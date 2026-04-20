@@ -22,13 +22,13 @@
 #include "DisplayManager.h"
 #include "Loader.h"
 
-#include "../services/DeviceService.h"
-#include "../services/PomodoroService.h"
+#include "DeviceService.h"
+#include "PomodoroService.h"
 
-#include "../ui/screens/HomeScreen.h"
-#include "../companion/MoodEngine.h"
-#include "../application/wled/WledManager.h"
-#include "../application/pomodoro/PomodoroEngine.h"
+#include "screens/HomeScreen.h"
+#include "MoodEngine.h"
+#include "wled/WledManager.h"
+#include "pomodoro/PomodoroEngine.h"
 
 // ============================================================
 //  AshuraCore  —  Top-level OS kernel
