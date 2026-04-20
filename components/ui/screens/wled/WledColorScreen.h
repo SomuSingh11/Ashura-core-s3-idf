@@ -4,10 +4,10 @@
 #include "hal.h"
 #include <cmath>
 
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../application/wled/WledManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "wled/WledManager.h"
 
 // ================================================================
 //  WledColorScreen  —  Color presets + hue scrubber

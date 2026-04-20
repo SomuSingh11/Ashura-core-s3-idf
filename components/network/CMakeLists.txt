@@ -1,14 +1,17 @@
 idf_component_register(
     SRCS
+        "WiFiManager.cpp"
         "WebSocketManager.cpp"
         "MessageRouter.cpp"
 
     INCLUDE_DIRS
         "."
         "${CMAKE_SOURCE_DIR}/include"
-        "${CMAKE_SOURCE_DIR}/components" 
 
     REQUIRES
+        services
+        shared
+
         nvs_flash
         esp_wifi
         esp_netif
@@ -18,8 +21,8 @@ idf_component_register(
         log
         json
         freertos
-        core
-        services
+        mdns
+        driver
 )
 
 target_compile_options(

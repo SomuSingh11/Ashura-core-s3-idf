@@ -3,8 +3,8 @@
 #include <functional>
 #include <algorithm>
 #include "hal.h"
-#include "../../ui/screens/IScreen.h"
-#include "../../core/DisplayManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
 
 // ================================================================
 //  CharPickerWidget  —  QWERTY keyboard for 4-button input

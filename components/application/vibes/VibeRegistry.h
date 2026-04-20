@@ -1,15 +1,15 @@
 #pragma once
 #include "Animation.h"
 
-#include "application/vibes/gifs/kakashi.h"
-#include "application/vibes/gifs/shoyo.h"
-#include "application/vibes/gifs/beFree.h"
-#include "application/vibes/gifs/bloom.h"
-#include "application/vibes/gifs/nocturne.h"
-#include "application/vibes/gifs/monkey_walk.h"
-#include "application/vibes/gifs/specBoy.h"
-#include "application/vibes/gifs/kuro.h"
-#include "application/vibes/gifs/fuckYou.h"
+#include "vibes/gifs/kakashi.h"
+#include "vibes/gifs/shoyo.h"
+#include "vibes/gifs/beFree.h"
+#include "vibes/gifs/bloom.h"
+#include "vibes/gifs/nocturne.h"
+#include "vibes/gifs/monkey_walk.h"
+#include "vibes/gifs/specBoy.h"
+#include "vibes/gifs/kuro.h"
+#include "vibes/gifs/fuckYou.h"
 
 
 // ============================================================

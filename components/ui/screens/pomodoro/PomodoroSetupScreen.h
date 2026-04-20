@@ -4,15 +4,15 @@
 #include <algorithm>
  
 #include "hal.h"
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../storage/AshuraPrefs.h"
-#include "../../../application/pomodoro/PomodoroEngine.h"
-#include "../../../application/pomodoro/PomodoroConfig.h"
-#include "../../../application/vibes/VibeRegistry.h"
-#include "../vibes/VibePickerScreen.h"
-#include "../../../ui/screens/pomodoro/PomodoroActiveScreen.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "AshuraPrefs.h"
+#include "pomodoro/PomodoroEngine.h"
+#include "pomodoro/PomodoroConfig.h"
+#include "vibes/VibeRegistry.h"
+#include "screens/vibes/VibePickerScreen.h"
+#include "screens/pomodoro/PomodoroActiveScreen.h"
  
 // ================================================================
 //  PomodoroSetupScreen  —  Configure and launch a Pomodoro session

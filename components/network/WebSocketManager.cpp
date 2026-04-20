@@ -1,6 +1,6 @@
 #include "WebSocketManager.h"
-#include "core/EventBus.h"
-#include "core/NotificationManager.h"
+#include "EventBus.h"
+#include "NotificationManager.h"
 #include "config.h"
 
 #include "nvs.h"

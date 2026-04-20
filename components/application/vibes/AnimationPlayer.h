@@ -4,7 +4,7 @@
 #include "esp_log.h"
 
 #include "Animation.h"
-#include "../../core/DisplayManager.h"
+#include "DisplayManager.h"
 #include "hal.h"
 
 // ============================================================

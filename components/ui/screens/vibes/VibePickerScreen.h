@@ -1,11 +1,11 @@
 #pragma once
 
 #include "config.h"
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../application/vibes/VibeRegistry.h"
-#include "../../../core/UIManager.h"
-#include "../../../ui/screens/vibes/VibePreviewScreen.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "vibes/VibeRegistry.h"
+#include "UIManager.h"
+#include "VibePreviewScreen.h"
 
 // ================================================================
 //  VibePickerScreen  —  List of animations to choose from

@@ -18,9 +18,9 @@
 //  BACK or SELECT → pop
 // ================================================================
 
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/TimeManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "TimeManager.h"
 
 #include <string>
 #include <esp_system.h>

@@ -15,12 +15,12 @@
 #include "WiFiManager.h"
 #include "NotificationManager.h"
 
-#include "../network/WebSocketManager.h"
-#include "../network/MessageRouter.h"
+#include "WebSocketManager.h"
+#include "MessageRouter.h"
 
-#include "../core/UIManager.h"
-#include "../core/DisplayManager.h"
-#include "../core/Loader.h"
+#include "UIManager.h"
+#include "DisplayManager.h"
+#include "Loader.h"
 
 #include "../services/DeviceService.h"
 #include "../services/PomodoroService.h"
@@ -57,8 +57,6 @@
 //    - HomeScreen signals
 //    - Physical button debounce → onInteraction()
 // ============================================================
-
-static const char* CORE_TAG = "AshuraCore";
 
 class AshuraCore {
     public: 

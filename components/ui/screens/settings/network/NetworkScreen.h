@@ -2,13 +2,13 @@
 #include <string>
 #include <algorithm>
 
-#include "../../IScreen.h"
-#include "../../../../core/DisplayManager.h"
-#include "../../../../core/UIManager.h"
-#include "../../../../core/WiFiManager.h"
-#include "../../../../network/WebSocketManager.h"
-#include "../../../../ui/screens/settings/network/WiFiStatusScreen.h"
-#include "../../../../ui/screens/settings/network/ServerStatusScreen.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "WiFiManager.h"
+#include "WebSocketManager.h"
+#include "WiFiStatusScreen.h"
+#include "screens/settings/network/ServerStatusScreen.h"
 
 // ================================================================
 //  NetworkScreen  —  Settings > Network submenu

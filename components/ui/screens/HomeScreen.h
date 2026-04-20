@@ -8,11 +8,11 @@
 #include <algorithm>  // std::min
 
 #include "IScreen.h"
-#include "../../core/DisplayManager.h"
-#include "../../core/TimeManager.h"
-#include "../../core/NotificationManager.h"
+#include "DisplayManager.h"
+#include "TimeManager.h"
+#include "NotificationManager.h"
 
-#include "../../companion/CompanionRenderer.h"
+#include "CompanionRenderer.h"
 
 
 // ================================================================

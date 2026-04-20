@@ -4,11 +4,11 @@
 #include <algorithm>
 
 #include "hal.h"
-#include "../../IScreen.h"
-#include "../../../../core/DisplayManager.h"
-#include "../../../../core/UIManager.h"
-#include "../../../../core/WiFiManager.h"
-#include "../../../widgets/CharPickerWidget.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "WiFiManager.h"
+#include "widgets/CharPickerWidget.h"
 
 // ================================================================
 //  WiFiCredentialsScreen  —  SSID + Password editor

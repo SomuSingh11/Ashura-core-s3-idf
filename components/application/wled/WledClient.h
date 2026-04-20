@@ -8,8 +8,8 @@
 #include "esp_http_client.h"
 
 #include "config.h"
-#include "application/wled/WledDevice.h"
-#include "application/wled/WledState.h"
+#include "WledDevice.h"
+#include "WledState.h"
 
 #include "cJSON.h"
 #include "esp_heap_caps.h"

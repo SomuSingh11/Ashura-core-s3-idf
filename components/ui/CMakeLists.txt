@@ -8,7 +8,6 @@ idf_component_register(
     INCLUDE_DIRS
         "."
         "${CMAKE_SOURCE_DIR}/include"
-        "${CMAKE_SOURCE_DIR}/components"
 
     REQUIRES
         log
@@ -25,6 +24,9 @@ idf_component_register(
         driver          # for I2C in DisplayManager
         esp_system      # for esp_reset_reason etc.
         spi_flash  
+        shared
+        companion
+        display
 )
 
 target_compile_options(

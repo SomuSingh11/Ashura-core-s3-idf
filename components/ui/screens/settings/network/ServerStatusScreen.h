@@ -4,10 +4,10 @@
 
 #include "hal.h"
 #include "config.h"
-#include "../../IScreen.h"
-#include "../../../../core/DisplayManager.h"
-#include "../../../../core/UIManager.h"
-#include "../../../../network/WebSocketManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "WebSocketManager.h"
 #include "ServerCredentialsScreen.h"
 
 // ================================================================

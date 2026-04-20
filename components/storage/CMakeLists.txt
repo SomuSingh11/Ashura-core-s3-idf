@@ -6,11 +6,11 @@ idf_component_register(
     INCLUDE_DIRS
         "."
         "${CMAKE_SOURCE_DIR}/include"
-        "${CMAKE_SOURCE_DIR}/components"
 
     REQUIRES
         nvs_flash
         log
+        shared
 )
 
 target_compile_options(

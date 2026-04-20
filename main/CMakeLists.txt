@@ -5,7 +5,6 @@ idf_component_register(
     INCLUDE_DIRS
         "."
         "${CMAKE_SOURCE_DIR}/include"
-        "${CMAKE_SOURCE_DIR}/components"
  
     REQUIRES
         core

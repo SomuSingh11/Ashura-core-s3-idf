@@ -1,7 +1,7 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "esp_log.h"
-#include "core/AshuraCore.h"
+#include "AshuraCore.h"
 
 static const char* MAIN_TAG = "main";
 static AshuraCore core;

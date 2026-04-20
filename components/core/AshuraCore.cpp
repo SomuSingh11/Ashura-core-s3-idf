@@ -10,8 +10,8 @@
 #include "AshuraRecord.h"
 #include "EventBus.h"
 #include "TimeManager.h"
-#include "core/AshuraCore.h"
-#include "storage/AshuraPrefs.h"
+#include "AshuraCore.h"
+#include "AshuraPrefs.h"
 
 #include "screens/AppMenuScreen.h"
 #include "screens/SubMenuScreen.h"
@@ -29,19 +29,21 @@
 #include "screens/vibes/VibePickerScreen.h"
 #include "screens/vibes/VibePreviewScreen.h"
 #include "screens/vibes/VibePlayerScreen.h"
-#include "application/vibes/VibeRegistry.h"
+#include "vibes/VibeRegistry.h"
 
 // ── Pomodoro ──────────────────────────────────────────────────
 #include "screens/pomodoro/PomodoroSetupScreen.h"
 
-#include "ui/assets/icons/clock.h"
-#include "ui/assets/icons/games.h"
-#include "ui/assets/icons/settings.h"
-#include "ui/assets/icons/vibes.h"
-#include "ui/assets/icons/wled.h"
+#include "assets/icons/clock.h"
+#include "assets/icons/games.h"
+#include "assets/icons/settings.h"
+#include "assets/icons/vibes.h"
+#include "assets/icons/wled.h"
 
 #include <vector>
 #include <string>
+
+static const char* CORE_TAG = "AshuraCore";
 
 // ============================================================
 //  AshuraOS::init  —  Full system boot
@@ -439,6 +441,12 @@ void AshuraCore::_initButtons()
       btn.lastDebounce = millis();
       btn.longFired    = false;
   };
+
+  seedButton((gpio_num_t)PIN_BUTTON_UP, _btnUp);
+  seedButton((gpio_num_t)PIN_BUTTON_DOWN, _btnDown);
+  seedButton((gpio_num_t)PIN_BUTTON_SELECT, _btnSelect);
+  seedButton((gpio_num_t)PIN_BUTTON_BACK, _btnBack);
+  
   ESP_LOGI(CORE_TAG, "Buttons initialized");
 }
 

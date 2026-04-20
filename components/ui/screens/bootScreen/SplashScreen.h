@@ -1,8 +1,8 @@
 #pragma once
 #include <string>
 #include "hal.h"
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
 
 
 class SplashScreen: public IScreen {

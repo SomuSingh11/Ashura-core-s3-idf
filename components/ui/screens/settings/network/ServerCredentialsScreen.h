@@ -4,11 +4,11 @@
 #include <algorithm>
 
 #include "hal.h"
-#include "../../IScreen.h"
-#include "../../../../core/DisplayManager.h"
-#include "../../../../core/UIManager.h"
-#include "../../../../network/WebSocketManager.h"
-#include "../../../widgets/CharPickerWidget.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "WebSocketManager.h"
+#include "widgets/CharPickerWidget.h"
 
 // ================================================================
 //  ServerCredentialsScreen  —  Host / Port / Path editor

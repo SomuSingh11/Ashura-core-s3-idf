@@ -2,10 +2,10 @@
 
 #include "IService.h"
 #include "esp_log.h"
-#include "core/AshuraRecord.h"
-#include "application/pomodoro/PomodoroEngine.h"
-#include "application/pomodoro/PomodoroConfig.h"
-#include "storage/AshuraPrefs.h"
+#include "AshuraRecord.h"
+#include "pomodoro/PomodoroEngine.h"
+#include "pomodoro/PomodoroConfig.h"
+#include "AshuraPrefs.h"
 
 // ================================================================
 //  PomodoroService  —  External command handler for Pomodoro

@@ -1,14 +1,14 @@
 #pragma once
  
 #include "hal.h"
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../core/NotificationManager.h"
-#include "../../../storage/AshuraPrefs.h"
-#include "../../../application/pomodoro/PomodoroEngine.h"
-#include "../../../application/vibes/AnimationPlayer.h"
-#include "../../../application/vibes/VibeRegistry.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "NotificationManager.h"
+#include "AshuraPrefs.h"
+#include "pomodoro/PomodoroEngine.h"
+#include "vibes/AnimationPlayer.h"
+#include "vibes/VibeRegistry.h"
  
 // ================================================================
 //  PomodoroCompleteScreen  —  Session done celebration

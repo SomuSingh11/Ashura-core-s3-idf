@@ -4,16 +4,16 @@
 #include <cstdio>
  
 #include "hal.h"
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../core/EventBus.h"
-#include "../../../storage/AshuraPrefs.h"
-#include "../../../application/pomodoro/PomodoroEngine.h"
-#include "../../../application/vibes/AnimationPlayer.h"
-#include "../../../application/vibes/VibeRegistry.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "EventBus.h"
+#include "AshuraPrefs.h"
+#include "pomodoro/PomodoroEngine.h"
+#include "vibes/AnimationPlayer.h"
+#include "vibes/VibeRegistry.h"
  
-#include "../../../ui/screens/pomodoro/PomodoroCompleteScreen.h"
+#include "screens/pomodoro/PomodoroCompleteScreen.h"
  
 // ================================================================
 //  PomodoroActiveScreen  —  Running Pomodoro session display

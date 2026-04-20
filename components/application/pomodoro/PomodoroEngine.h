@@ -4,8 +4,8 @@
 #include <string>
 #include "hal.h"
 #include "esp_log.h"
-#include "application/pomodoro/PomodoroConfig.h"
-#include "core/EventBus.h"
+#include "PomodoroConfig.h"
+#include "EventBus.h"
  
 // ================================================================
 //  PomodoroEngine  —  Pure timer state machine

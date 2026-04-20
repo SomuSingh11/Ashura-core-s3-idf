@@ -31,7 +31,7 @@
 // ================================================================
 
 #include "IScreen.h"
-#include "../../core/DisplayManager.h"
+#include "DisplayManager.h"
 #include "config.h"
 #include <string>
 #include <vector>

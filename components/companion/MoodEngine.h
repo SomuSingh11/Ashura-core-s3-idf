@@ -1,7 +1,7 @@
 #pragma once
 #include "hal.h"
-#include "../companion/EyeParams.h"
-#include "../core/EventBus.h"
+#include "EyeParams.h"
+#include "EventBus.h"
 
 // ================================================================
 //  MoodEngine  —  owns the companion's current mood

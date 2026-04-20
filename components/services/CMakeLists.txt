@@ -5,13 +5,13 @@ idf_component_register(
     INCLUDE_DIRS
         "."
         "${CMAKE_SOURCE_DIR}/include"
-        "${CMAKE_SOURCE_DIR}/components"
 
     REQUIRES
         log
         json
         freertos
         network
+        shared
 )
 
 target_compile_options(

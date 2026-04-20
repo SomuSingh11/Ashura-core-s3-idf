@@ -1,6 +1,6 @@
 #include "DeviceService.h"
 #include "config.h"
-#include "core/EventBus.h"
+#include "EventBus.h"
 #include "esp_log.h"
 #include <cstring>
 

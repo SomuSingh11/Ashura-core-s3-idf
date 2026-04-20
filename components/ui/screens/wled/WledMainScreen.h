@@ -4,15 +4,15 @@
 #include <algorithm>
 
 #include "hal.h"
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../application/wled/WledManager.h"
-#include "../../../ui/screens/wled/WledPowerScreen.h"
-#include "../../../ui/screens/wled/WledBrightnessScreen.h"
-#include "../../../ui/screens/wled/WledEffectsScreen.h"
-#include "../../../ui/screens/wled/WledColorScreen.h"
-#include "../../../ui/screens/wled/WledSpeedScreen.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "wled/WledManager.h"
+#include "screens/wled/WledPowerScreen.h"
+#include "screens/wled/WledBrightnessScreen.h"
+#include "screens/wled/WledEffectsScreen.h"
+#include "screens/wled/WledColorScreen.h"
+#include "screens/wled/WledSpeedScreen.h"
 
 // ================================================================
 //  WledMainScreen  —  Menu for active WLED device

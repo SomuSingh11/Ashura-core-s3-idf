@@ -28,11 +28,11 @@
 
 #include "hal.h"
 #include <functional>
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../storage/AshuraPrefs.h"
-#include "../../../application/vibes/AnimationPlayer.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "AshuraPrefs.h"
+#include "vibes/AnimationPlayer.h"
 
 class VibePreviewScreen : public IScreen {
     public:

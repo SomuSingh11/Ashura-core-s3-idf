@@ -4,10 +4,10 @@
 #include <algorithm>
 
 #include "hal.h"
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../application/wled/WledManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "wled/WledManager.h"
 
 // ================================================================
 //  WledSpeedScreen  —  Effect speed + intensity sliders

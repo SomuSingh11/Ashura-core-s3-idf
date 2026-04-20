@@ -2,12 +2,12 @@
 #include <string>
 #include <algorithm>
 
-#include "../../IScreen.h"
+#include "IScreen.h"
 #include "hal.h"
-#include "../../../../core/DisplayManager.h"
-#include "../../../../core/UIManager.h"
-#include "../../../../core/WiFiManager.h"
-#include "../../../../core/NotificationManager.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "WiFiManager.h"
+#include "NotificationManager.h"
 #include "WiFiCredentialsScreen.h"
 #include "config.h"
 

@@ -1,14 +1,22 @@
 idf_component_register(
     SRCS
         "AshuraCore.cpp"
-        "WiFiManager.cpp"
 
     INCLUDE_DIRS
         "."
-        "${CMAKE_SOURCE_DIR}/include"             # pins.h, config.h, hal.h
-        "${CMAKE_SOURCE_DIR}/components"         
+        "${CMAKE_SOURCE_DIR}/include"             # pins.h, config.h, hal.h       
 
     REQUIRES
+        ui
+        network
+        application
+        companion
+        storage
+        services
+        u8g2
+        shared
+        display
+        
         nvs_flash
         esp_wifi
         esp_netif
@@ -26,13 +34,7 @@ idf_component_register(
         esp_common
         esp_http_client
         json
-        ui
-        network
-        application
-        companion
-        storage
-        services
-        u8g2
+        
 )
 
 target_compile_options(

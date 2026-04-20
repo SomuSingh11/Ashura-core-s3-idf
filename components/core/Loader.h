@@ -4,8 +4,8 @@
 #include <map>
 #include <functional>
 
-#include "../ui/screens/IScreen.h"
-#include "../core/DisplayManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
 
 // ============================================================
 // Loader — Application registry and builder

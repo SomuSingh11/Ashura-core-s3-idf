@@ -4,10 +4,10 @@
 #include <mutex>
 
 #include "hal.h"
-#include "../../application/wled/WledDevice.h"
-#include "../../application/wled/WledClient.h"
-#include "../../application/wled/WledState.h"
-#include "../../application/wled/WledDiscovery.h"
+#include "WledDevice.h"
+#include "WledClient.h"
+#include "WledState.h"
+#include "WledDiscovery.h"
 
 // ================================================================
 //  WledManager  —  Central WLED controller

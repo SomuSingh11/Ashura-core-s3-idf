@@ -1,6 +1,6 @@
 #pragma once
 #include <vector>
-#include "screens/IScreen.h"
+#include "IScreen.h"
 #include "DisplayManager.h"
 
 // ============================================================

@@ -5,7 +5,6 @@ idf_component_register(
     INCLUDE_DIRS
         "."
         "${CMAKE_SOURCE_DIR}/include"
-        "${CMAKE_SOURCE_DIR}/components" 
 
     REQUIRES
         nvs_flash
@@ -15,6 +14,7 @@ idf_component_register(
         json
         freertos
         esp_timer
+        display
 )
 
 target_compile_options(

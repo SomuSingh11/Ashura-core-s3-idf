@@ -6,8 +6,8 @@
 #include "esp_log.h"
 #include "mdns.h"
 
-#include "application/wled/WledDevice.h"
-#include "application/wled/WledClient.h"
+#include "WledDevice.h"
+#include "WledClient.h"
 
 // ================================================================
 //  WledDiscovery  —  mDNS scan for WLED devices

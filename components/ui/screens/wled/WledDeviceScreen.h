@@ -5,15 +5,15 @@
 #include "config.h"
 #include "hal.h"
 
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../core/UIManager.h"
-#include "../../../application/wled/WledManager.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "UIManager.h"
+#include "wled/WledManager.h"
 
 
 // Forward declare to avoid circular include
 class WledMainScreen;
-#include "../../../ui/screens/wled/WledMainScreen.h"
+#include "screens/wled/WledMainScreen.h"
 
 // ================================================================
 //  WledDeviceScreen  —  Device list + discovery

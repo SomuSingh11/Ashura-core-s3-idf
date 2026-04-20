@@ -1,8 +1,8 @@
 #pragma once
 
-#include "../IScreen.h"
-#include "../../../core/DisplayManager.h"
-#include "../../../application/vibes/AnimationPlayer.h"
+#include "IScreen.h"
+#include "DisplayManager.h"
+#include "vibes/AnimationPlayer.h"
 
 // ================================================================
 //  VibePlayerScreen  —  Fullscreen animation loop (screensaver)
