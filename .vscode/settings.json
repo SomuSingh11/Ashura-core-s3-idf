@@ -1,0 +1,16 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "clangd.path": "/home/k4ge/.espressif/tools/esp-clang/16.0.1-fe4f10a809/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/home/k4ge/Code/LearningESP/ESP-IDF/esp-s3-idf/ashura-core-s3-idf/build"
+  ],
+  "idf.currentSetup": "/home/k4ge/.espressif/v5.2.1/esp-idf",
+  "idf.openOcdConfigs": ["board/esp32s3-builtin.cfg"],
+  "idf.flashType": "UART",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.port": "/dev/ttyACM0"
+}
